@@ -39,7 +39,6 @@ This project uses real-world delay data to:
 ## **Files**
 
 * `Public_Transport_Optimization_GA.ipynb` — full implementation  
-* *(Dataset not included in this repository)*  
 
 ---
 
